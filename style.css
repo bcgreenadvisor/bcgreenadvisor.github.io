@@ -95,3 +95,4 @@ button{min-height:46px;padding:8px 18px;font:inherit;font-weight:650;color:var(-
 @media(max-width:820px){.plan{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){select{padding-inline:8px 2px;font-size:16px}}
 #live{list-style:none;padding:0;color:var(--soft);font-size:.92rem;display:grid;gap:4px}
+.independent{font-size:1.1rem;font-weight:700}
