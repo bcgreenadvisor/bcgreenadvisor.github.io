@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Home Advisor | BC Green Advisor</title>
+<meta name="description" content="Compare heat pumps, insulation, solar, electric cars and more for a home like yours in BC, by yearly savings, carbon and payback.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="name" href="index.html">BC Green Advisor</a><nav aria-label="Main"><a href="index.html">Home</a><a href="planner.html" aria-current="page">Planner</a><a href="tools.html">Green tools</a><a href="contact.html">Contact</a></nav></div></header>
+<main id="main">
+<section class="top plain"><div class="wrap">
+<h1>Green Home Advisor</h1>
+<p>See how home upgrades compare on yearly savings, carbon and payback. Change the details to match your home.</p>
+</div></section>
+<section class="band"><div class="wrap plan">
+<div><h2>Your home</h2><form id="planner"><label for="climate">Where you live<select id="climate"><option value="coast" selected>South coast and Vancouver Island</option><option value="interior">Southern interior</option><option value="north">Northern BC</option></select></label><div class="pair"><label for="type">Home<select id="type"><option value="house" selected>House, townhouse</option><option value="condo">Condo or apartment</option></select></label><label for="utility">Electricity from<select id="utility"><option value="bchydro" selected>BC Hydro</option><option value="fortisbc">FortisBC</option></select></label></div><p id="fortis" class="money" style="margin:0" hidden>FortisBC’s electricity price may differ from the one we start with. Enter yours under “Energy prices”.</p><label for="size">Heated floor area<small id="size-text">150 m², or 1,615 sq ft</small><input id="size" type="range" min="40" max="400" step="5" value="150"></label><div class="pair"><label for="shell">Insulation<select id="shell"><option value="older">Older or drafty</option><option value="average" selected>Average</option><option value="newer">Newer or upgraded</option></select></label><label for="people">People at home<input id="people" type="number" min="1" max="12" value="3" inputmode="numeric"></label></div><div class="pair"><label for="fuel">Main heating<select id="fuel"><option value="gas" selected>Natural gas</option><option value="electricity">Electric</option><option value="oil">Oil</option><option value="propane">Propane</option><option value="heatpump">Heat pump already</option></select></label><label for="water">Hot water<select id="water"><option value="gas" selected>Natural gas</option><option value="electricity">Electric</option><option value="oil">Oil</option><option value="propane">Propane</option><option value="heatpump">Heat pump already</option></select></label></div><div class="pair"><label for="stove">Stove<select id="stove"><option value="gas" selected>Natural gas</option><option value="other">Electric or other</option></select></label><label for="km">Gas car driving<select id="km"><option value="0">No gas car</option><option value="8000">8,000 km/year</option><option value="15000" selected>15,000 km/year</option><option value="25000">25,000 km/year</option></select></label></div><label for="budget">Budget for one upgrade<select id="budget"><option value="0" selected>Show everything</option><option value="5000">Up to $5,000 after rebates</option><option value="15000">Up to $15,000 after rebates</option></select></label><details><summary>Energy prices</summary><div id="prices"></div></details><ul id="live" aria-label="Where today’s prices came from"></ul><button type="button" id="reset">Start over</button></form></div>
+<div><div class="bar"><h2>Your upgrades</h2><label for="sort">Sort by<select id="sort"><option value="dollars">Yearly savings</option><option value="kg">Carbon cut</option><option value="payback">Payback time</option></select></label></div>
+<p id="summary" role="status"></p>
+<ul id="results"></ul>
+<noscript><p>This tool needs JavaScript to work out your results.</p></noscript>
+<p style="margin-top:20px">Each result looks at one upgrade on its own, so don’t add them together. For example, better insulation means a heat pump has less left to save.</p></div>
+</div></section>
+<section class="deep band"><div class="wrap">
+<h2>Where the numbers come from</h2>
+<p style="margin-top:12px">These are rough estimates to help you compare, not a quote or a home assessment. Your browser checks the electricity, gas, gasoline and heating oil prices with the official sources, at most once a day. What you enter stays on your device. Rebates and other figures were checked December 24, 2026. Prices leave out taxes and fixed daily charges.</p>
+<ul class="sources">
+<li><b>Electricity:</b> <a href="https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/flat.html">BC Hydro flat rate</a>. On the tiered rate, heavier use costs more.</li>
+<li><b>Natural gas:</b> <a href="https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates">FortisBC residential rates</a>, adding delivery, storage, transport and the gas itself.</li>
+<li><b>Gasoline and heating oil:</b> <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101">Statistics Canada’s monthly averages for Vancouver</a>.</li>
+<li><b>Propane, $1.10 per litre:</b> our estimate, because we found no published BC average. Use the price on your bill.</li>
+<li><b>Carbon:</b> <a href="https://www2.gov.bc.ca/gov/content/environment/climate-change/data/electricity">22.8 g per kWh for BC’s grid in 2025</a>, and <a href="https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/output-based-pricing-system/federal-greenhouse-gas-offset-system/emission-factors-reference-values.html">federal emission factors</a> for fuels. This covers energy use only, not making the equipment.</li>
+<li><b>Solar:</b> <a href="https://greenbuildingcanada.ca/average-cost-solar-panels-british-columbia/">about 1,060 kWh a year and $2,900 per kilowatt</a>, with 40% of the power used at home (our estimate) and the rest sold to <a href="https://app.bchydro.com/accounts-billing/electrical-connections/customer-generation/self-generation.html">BC Hydro at 10¢</a>.</li>
+<li><b>Our estimates:</b> heating need by home size, insulation and climate, equipment efficiency, hot water use, 9 L per 100 km for a gas car, 20 kWh per 100 km for an electric one, and the other upgrade costs.</li>
+</ul></div></section>
+<script src="prices.js"></script>
+<script src="planner.js"></script>
+</main>
+<footer><div class="wrap">
+<p>BC Green Advisor is an independent information site. It is not affiliated with the Government of British Columbia, CleanBC, BC Hydro or FortisBC.</p>
+<p>We share general information, not professional or personalized energy assessments. Rebates and rates change, so confirm details with the program before you buy.</p>
+<p><a href="tools.html">Green tools</a> &nbsp; <a href="contact.html">Contact</a></p>
+</div></footer>
+</body>
+</html>
